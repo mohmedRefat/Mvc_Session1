@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+a {
+  color: #0d9488;
+}
+
+a.navbar-brand {
+  color: #0d9488;
+  font-weight: 600;
+}
+
+.navbar {
+  background-color: #f0fdfa !important;
+}
+
+h1, h2, h3 {
+  color: #0f766e;
+}
+
+.btn-primary {
+  background-color: #0d9488;
+  border-color: #0d9488;
+}
